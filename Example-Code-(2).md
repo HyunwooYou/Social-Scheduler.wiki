@@ -1,10 +1,10 @@
 # Extract meaningful feature
 
-1. Download library and data file http://shineware.tistory.com/entry/KOMORAN-ver-24 
-1. Add “KOMORAN ver2.4” library to project and set . 
-1. Check the path of the models and set them in your code. 
-1. Write sample sentence in analyze method. 
-1. Check the results in the screen.
+1. (http://shineware.tistory.com/entry/KOMORAN-ver-24) 사이트에서 라이브러리 및 데이터 파일 다운로드 
+1. 프로젝트 설정에서 'KOMORAN ver2.4' 라이브러리 추가 
+1. Model 파일 경로 확인 후 코드 상에서 경로 설정
+1. analyze 메소드에 파라미터로 String 입력 
+1. 결과 확인 
 
 ### Sample code
 * analyze(String sentence) : Returns the analysis of the entered sentence. 
