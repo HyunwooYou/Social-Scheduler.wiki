@@ -30,6 +30,8 @@
 
 # Result Page
 
-The result page maps the optimal route based on the travel schedule created in the previous page. The user can efficiently travel in the order of time. If you click the red button, user can see tourist information. <br>
+결과 페이지는 이전 페이지에서 작성된 여행 일정에 따라 최적의 경로를 매핑합니다. 붉은 색 선으로 여행지가 연결되고, 사용자는 시간 순서대로 여행지를 효율적으로 이동할 수 있습니다. 빨간색 버튼을 클릭하면 여행지 위치를 파악할 수 있습니다. 사용자의 선호에 따라 지도의 크기도 조정 가능합니다. 
+
+<br>
 
 ![](http://postfiles7.naver.net/MjAxNzA0MTdfMTY5/MDAxNDkyNDA5ODc2MDA1.t7TXEJAckWgm-ZIqT9R77HfeGeB6uJsFN7BXJM0Amo4g.8VUmURsr3gQFXmWVBj5qw4n9oRSlG1rAMw3gyhuzi4Ug.PNG.rmard/xxx.png?type=w2)
