@@ -10,3 +10,4 @@
 
 [Example Code (2)](https://github.com/HyunwooYou/Social-Scheduler/wiki/Example-Code-(2))
 
+[Marketing Plan](https://github.com/HyunwooYou/Social-Scheduler/wiki/Marketing-Plan)
