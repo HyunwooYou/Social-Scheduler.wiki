@@ -1,6 +1,8 @@
 # Login
 
-This is the first screen you can see when you visit a website. The Twitter data is stored in the spring H2 database(Embedded DB) while allowing Twitter to be extracted through sign up. After completing the sign up, you will be taken to a page with a button to receive recommendation.<br>
+웹사이트를 방문 할 때 처음 보여지는 페이지입니다. 배경 이미지는 초단위로 잔상을 남기며 지속적으로 바뀝니다. 상단에는 ID, PW를 작성하는 TextArea가 있습니다. Twitter 데이터는 Spring Boot 자체적으로 제공하는 H2 데이터베이스에 저장됩니다. Tweets은 사용자의 데이터 접근 인증을 과정을 거쳐서 추출할 수 있습니다. 가입을 마친 후에 권장 추천 받을 수 있는 페이지로 이동합니다. 
+
+<br>
 
 
 ![](http://postfiles13.naver.net/MjAxNzA0MTdfODAg/MDAxNDkyNDA5NTg0MzQ2.BjDuiR6LaQAiJlwf59FhlzPK4mKdMPoT_XFcFbwml4wg.5tHJ1BGWNhkja1uQ7AuPM9hTBRyJFyFHU6nHcTYDsFsg.PNG.rmard/1.png?type=w2)
