@@ -10,7 +10,7 @@
 ***
 ### 1. Member variables for authentication
 
-- Set the values obtained from the Twitter developer page.
+- Twitter 개발자 페이지에서 얻은 값을 설정합니다. 
 
       private static final String YOUR_API_KEY = "Consumer Key"; 
       private static final String YOUR_API_SECRET = "Consumer Secret"; 
@@ -22,9 +22,9 @@
 
 ***
 ### 2. Execute authentication process to obtain access token.
-- OAuthService : It is used in the authentication process.
-- HttpServletRequest : Include related processing in request.
-- HttpServletResponse : Include related processing in response.
+- OAuthService : 인증 프로세스에서 사용됩니다.
+- HttpServletRequest : 서버로의 요청시 사용됩니다. 
+- HttpServletResponse : 사용자에 대한 응답시 사용됩니다. 
 
       @RequestMapping(value ="/signin", method = RequestMethod.GET) 
       public void signin(HttpServletRequest request, HttpServletResponse response)throws IOException {
@@ -44,8 +44,8 @@
 
 ***
 ### 3. The process of retrieving tweets using access token.
-- Model : Visualize tweets in View.
-- JSONObject : Transform the data into JSON format.  
+- Model : Server에서 Client로 Tweet 정보를 전달하는 객체입니다.
+- JSONObject : 특정 데이터를 JSON 형식으로 변경하는 객체입니다.  
     
       @RequestMapping(value ="/callback", method = RequestMethod.GET)
       public String callback(@RequestParam(value = "oauth_token", required = false) String oauth_token,
