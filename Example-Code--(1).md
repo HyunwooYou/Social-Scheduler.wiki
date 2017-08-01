@@ -1,0 +1,83 @@
+# How to extract tweets from twitter with scribe OAuth Library.
+
+1. Connect [Twitter developer](https://dev.twitter.com/products/web) site. 
+2. Create New App. 
+3. Fill in the form. 
+4. After completing form, you can get customer key(API key) and secret(API Secret).
+5. Collect access token from user. 
+6. You can get tweets using access token. 
+
+***
+### 1. Member variables for authentication
+
+- Set the values obtained from the Twitter developer page.
+
+      private static final String YOUR_API_KEY = "Consumer Key"; 
+      private static final String YOUR_API_SECRET = "Consumer Secret"; 
+
+      private static final String HOST = "http://localhost:9000";
+      private static final String CALLBACK_URL = "/twitter/callback"; 
+      //API End point
+      private static final String PROTECTED_RESOURCE_URL = "https://api.twitter.com/1.1/account/verify_credentials.json";
+
+***
+### 2. Execute authentication process to obtain access token.
+- OAuthService : It is used in the authentication process.
+- HttpServletRequest : Include related processing in request.
+- HttpServletResponse : Include related processing in response.
+
+      @RequestMapping(value ="/signin", method = RequestMethod.GET) 
+      public void signin(HttpServletRequest request, HttpServletResponse response)throws IOException {
+
+        OAuthService service = new ServiceBuilder()
+          .provider(TwitterApi.Authenticate.class)
+          .apiKey(YOUR_API_KEY)
+          .apiSecret(YOUR_API_SECRET)
+          .callback(HOST + CALLBACK_URL)
+          .build();
+
+        Token requestToken = service.getRequestToken();
+        String redirectURL = service.getAuthorizationUrl(requestToken);
+
+        response.sendRedirect(redirectURL);
+      }
+
+***
+### 3. The process of retrieving tweets using access token.
+- Model : Visualize tweets in View.
+- JSONObject : Transform the data into JSON format.  
+    
+      @RequestMapping(value ="/callback", method = RequestMethod.GET)
+      public String callback(@RequestParam(value = "oauth_token", required = false) String oauth_token,
+      @RequestParam(value = "oauth_verifier", required = false) String oauth_verifier,
+        HttpServletRequest request, HttpServletResponse response, Model model) {            
+
+        OAuthService service = new ServiceBuilder()
+          .provider(TwitterApi.Authenticate.class)
+          .apiKey(YOUR_API_KEY)
+          .apiSecret(YOUR_API_SECRET)
+          .callback(HOST + CALLBACK_URL)
+          .build();
+
+        final Verifier verifier = new Verifier(oauth_verifier);
+        final Token requestToken = new Token(oauth_token, oauth_verifier);
+        final Token accessToken = service.getAccessToken(requestToken, verifier);
+
+        final OAuthRequest oauthRequest = new OAuthRequest(Verb.GET, PROTECTED_RESOURCE_URL, service);
+        service.signRequest(accessToken, oauthRequest);
+
+        final Response resourceResponse = oauthRequest.send();     
+        final JSONObject obj = new JSONObject(resourceResponse.getBody());
+    
+        String twitterId = obj.getString("id_str");
+        String name = obj.getString("name");
+        String profileImageUrl = obj.getString("profile_image_url");
+
+        model.addAttribute("id", twitterId);
+        model.addAttribute("name", name);
+        model.addAttribute("imageUrl", profileImageUrl);
+  
+        request.getSession().setAttribute("TWITTER_ACCESS_TOKEN", accessToken);
+
+        return "twitter/profile";
+      }
