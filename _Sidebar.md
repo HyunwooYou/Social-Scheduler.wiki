@@ -6,5 +6,5 @@
 
 [Progress Procedure](https://github.com/HyunwooYou/Social-Scheduler/wiki/Progress-Procedure)
 
-
+[Example Code (1)](https://github.com/HyunwooYou/Social-Scheduler/wiki/Example-Code--(1))
 
