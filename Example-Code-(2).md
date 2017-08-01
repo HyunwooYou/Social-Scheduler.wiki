@@ -24,13 +24,8 @@
 ***
 
 ### Result 
-- 명사는 사용자의 관심사를 추출하는데 사용됩니다. 
-
-<br>
-
-- first, second 중에서 second는 형태소를 의미합니다. 명사는 NNG로 표현됩니다. 
-
-<br>
+- 명사는 사용자의 관심사를 추출하는데 사용됩니다. <br>
+- first, second 중에서 second는 형태소를 의미합니다. 명사는 NNG로 표현됩니다. <br>
 
         Pair [first=안녕, second=NNG]
         Pair [first=하, second=XSV]
