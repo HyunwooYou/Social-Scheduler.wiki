@@ -11,7 +11,9 @@
 
 # Getting Twitter Authorization
 
-This page authorizes the extraction of the text contained in the Twitter account. During the authentication process, the accessToken is passed to the page. If the accessToken is already registered, it will not go through this page. It is an authentication site provided by Twitter.<br>
+사용자가 Twitter 계정에 포함된 Tweets 추출을 허가하는 Twitter 자체 제작 페이지입니다. 인증 과정 중에 AccessToken이 페이지로 전달됩니다. AccessToken이 이미 등록 된 경우에는 페이지로 전달 과정을 거치지 않고 Tweets을 추출합니다. 인증 과정을 거친 뒤에는 Index 페이지로 이동하고 '도' 단위로 지역을 선택한 뒤에 추천 페이지로 이동합니다. ex) 경기도
+
+<br>
 
 ![](http://postfiles1.naver.net/MjAxNzA0MTdfNDAg/MDAxNDkyNDA5NTg0OTM2.HBsJ56Z5BT3ps0rMwyhT6DOendjPtdST-3sC4pdc0zwg.RCziWh5brqUdsLEr0fxr04yRADEeeEpgf6RXvgmI_44g.PNG.rmard/2.png?type=w2)
 
