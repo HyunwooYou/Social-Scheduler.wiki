@@ -20,5 +20,3 @@
     - Google Map API를 사용한 직관적인 여행 경로 표시 
     - Instagram 컨텐츠를 사용한 여행지 시각화 
 
-### System Architecture
-![](http://postfiles1.naver.net/MjAxNzA0MTdfMjk0/MDAxNDkyNDA4NDg3Njcw.KSo4ap7g7pvs9jc8LeDqAlG2BP1OXdJCZjNGoLc0gSMg.6VnU2-fxoc1KGI7BABkEsDShpRNNDygbJQ9WA5RGbBkg.PNG.rmard/xxxxxxxxxxx.png?type=w2)
