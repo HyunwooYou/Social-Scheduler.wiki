@@ -1,11 +1,11 @@
 # How to extract tweets from twitter with scribe OAuth Library.
 
-1. Connect [Twitter developer](https://dev.twitter.com/products/web) site. 
-2. Create New App. 
-3. Fill in the form. 
-4. After completing form, you can get customer key(API key) and secret(API Secret).
-5. Collect access token from user. 
-6. You can get tweets using access token. 
+1. [Twitter developer](https://dev.twitter.com/products/web) 사이트 접속  
+2. 새로운 App 생성  
+3. 양식에 맞추어 정보 기재
+4. 요구사항 작성 이후 Customer Key, Secret Key 획득 
+5. 사용자로부터 Access Token 수집 
+6. Access Token을 사용하여 Tweet 추출 
 
 ***
 ### 1. Member variables for authentication
