@@ -7,8 +7,8 @@
 1. 품사별로 분리된 결과 확인 
 
 ### Sample code
-* analyze(String sentence) : Returns the analysis of the entered sentence. 
-* Komoran : Perform morpheme analysis
+* analyze(String sentence) : Sentence 분석 결과를 반환합니다. 
+* Komoran : 형태소를 분석합니다. 
 
         Komoran komoran = new Komoran("D:\\4_Shineware\\05_KOMORAN_2.0\\models");
 
@@ -24,8 +24,13 @@
 ***
 
 ### Result 
-- Nouns are used to extract user interests. <br>
-- The value of second means morpheme. In general, NNG representing nouns are used.<br>
+- 명사는 사용자의 관심사를 추출하는데 사용됩니다. 
+
+<br>
+
+- first, second 중에서 second는 형태소를 의미합니다. 명사는 NNG로 표현됩니다. 
+
+<br>
 
         Pair [first=안녕, second=NNG]
         Pair [first=하, second=XSV]
