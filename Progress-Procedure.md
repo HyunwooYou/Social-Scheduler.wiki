@@ -10,7 +10,7 @@
 
 # Getting Twitter Authorization
 
-사용자가 Tweets 추출을 허가하는 Twitter에서 제공하는 인증 페이지입니다. 인증 과정 중에 AccessToken이 페이지로 전달됩니다. AccessToken이 이미 등록 된 경우에는 페이지로 전달 과정을 거치지 않고 Tweets을 추출합니다. 인증 과정을 거친 뒤에는 Index 페이지로 이동하고 '도' 단위로 지역을 선택한 뒤에 추천 페이지로 이동합니다. ex) 제주도
+사용자가\의 Tweets 추출을 허가하는 Twitter에서 제공하는 인증 페이지입니다. 인증 과정 중에 Access Token이 페이지로 전달됩니다. Access Token이 이미 등록 된 경우에는 페이지로 전달 과정을 거치지 않고 Tweets을 추출합니다. 인증 과정을 거친 뒤에는 Index 페이지로 이동하고 '도' 단위로 지역을 선택한 뒤에 추천 페이지로 이동합니다. ex) 제주도
 
 <br>
 
