@@ -4,8 +4,6 @@
 2. 기존의 여행지 추천 사이트는 사용자별 선호도 반영이 어렵습니다. 
 ![](http://postfiles2.naver.net/MjAxNzA0MTdfOTYg/MDAxNDkyNDA5MDU2ODQw.v10lSjM-sdOI5FWNcJYx4cAcdtFQd0dyxfmIJ9KQ_qUg.kk7b7aHYfXgOxhdd4FNby9wtmSzlbIwnWlKbOXbkArIg.PNG.rmard/3333333333.PNG?type=w2)
 
-<br>
-
 ### FUNCTIONS
 1. SNS 데이터 및 여행 데이터 수집 
     - SNS 데이터 크롤링 
