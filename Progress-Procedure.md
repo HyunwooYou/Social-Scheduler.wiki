@@ -7,7 +7,7 @@
 
 # Getting Twitter Authorization
 
-![](https://cafeptthumb-phinf.pstatic.net/MjAxNzA4MDJfMjE4/MDAxNTAxNjUwMjQ0NzYx.L9lbswAs5kO8dbd4Rdh6TW4E0WG8vwGl3NEtQBErlP4g.5KWjObuOS-4vXz6zOjUUaObFnZXUnfpi4pAFMbm82Ykg.PNG.gusdn1460/2.png?type=w740)
+![](https://cafeptthumb-phinf.pstatic.net/MjAxNzA4MDJfNjgg/MDAxNTAxNjUwNDkwOTg5.Xe4I-dsV-fOQjSC_699wGya-OyQzMPU5PREFkiDDjOcg.eDwsH-EeyLX1OzaGj4Oh3w2KbuPcmGQAilGsEZymmdQg.JPEG.gusdn1460/K-013.jpg?type=w740)
 <br>
 사용자가의 Tweet 추출을 허가하는 Twitter에서 제공하는 인증 페이지입니다. 인증 과정 중에 사용자별 Access Token이 페이지로 전달됩니다. Access Token이 이미 등록 된 경우에는 페이지로 전달 과정을 거치지 않고 Tweet을 추출합니다. 인증 과정을 거친 뒤에는 Index 페이지로 이동하고, 제주도와 같은 '도' 단위로 지역을 선택한 뒤에 추천 페이지로 이동합니다. 
 <br><br> 
