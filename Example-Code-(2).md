@@ -6,7 +6,7 @@
 1. analyze 메소드에 파라미터로 String 입력 
 1. 품사별로 분리된 결과 확인 
 
-1. ### Sample code
+### 1. Sample code
 * analyze(String sentence) : Sentence 분석 결과를 반환합니다. 
 * Komoran : 형태소를 분석합니다. 
 
@@ -23,7 +23,7 @@
 
 ***
 
-2. ### Result 
+### 2. Result 
 - 명사는 사용자의 관심사를 추출하는데 사용됩니다. <br>
 - first, second 중에서 second는 형태소를 의미합니다. 명사는 NNG로 표현됩니다. <br>
 
