@@ -1,4 +1,4 @@
-# Extract meaningful feature
+## Extract meaningful feature
 
 1. (http://shineware.tistory.com/entry/KOMORAN-ver-24) 사이트에서 라이브러리 및 데이터 파일 다운로드 
 1. 프로젝트 설정에서 'KOMORAN ver2.4' 라이브러리 추가 
