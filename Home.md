@@ -1,4 +1,4 @@
-# INTRODUCTION
+# Introduction
 ### Why Social Scheduler is Needed ?
 1. SNS는 사용자의 사회적 관계를 분석하는데 유용합니다. 이를 이용하여 개인화된 여행 경로를 추천할 수 있습니다. 
 2. 기존의 여행지 추천 사이트는 사용자별 선호도 반영이 어렵습니다. 
